@@ -40,3 +40,7 @@ data/backups/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Dumps com dados pessoais (nunca versionar)
+data/scripts_sql/
+*.sql.bak
